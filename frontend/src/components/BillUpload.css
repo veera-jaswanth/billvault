@@ -1,0 +1,124 @@
+.bill-upload-container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.upload-card {
+  background: white;
+  border-radius: var(--radius);
+  padding: 30px;
+  box-shadow: var(--shadow);
+}
+
+.upload-card h2 {
+  color: var(--dark);
+  margin-bottom: 8px;
+  font-size: 24px;
+}
+
+.upload-subtitle {
+  color: #6b7280;
+  margin-bottom: 25px;
+  font-size: 14px;
+}
+
+.image-upload-section {
+  margin-bottom: 25px;
+}
+
+.upload-buttons {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.btn-upload-action {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+  border: 2px dashed var(--border);
+  border-radius: var(--radius);
+  background-color: var(--light);
+  color: var(--text);
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-upload-action:hover {
+  border-color: var(--primary);
+  background-color: #f0f4ff;
+  color: var(--primary);
+}
+
+.upload-icon {
+  font-size: 28px;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.image-preview-container {
+  position: relative;
+  margin-bottom: 15px;
+}
+
+.bill-preview {
+  width: 100%;
+  max-height: 400px;
+  object-fit: cover;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+}
+
+.btn-change-image {
+  width: 100%;
+  margin-top: 12px;
+  padding: 10px 16px;
+  background-color: var(--light);
+  color: var(--primary);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-change-image:hover {
+  background-color: #f0f4ff;
+}
+
+.location-info {
+  background-color: var(--light);
+  padding: 12px;
+  border-radius: var(--radius);
+  font-size: 13px;
+  margin-bottom: 20px;
+  color: var(--text);
+}
+
+.location-info p {
+  margin: 0;
+}
+
+@media (max-width: 480px) {
+  .bill-upload-container {
+    padding: 15px;
+  }
+
+  .upload-card {
+    padding: 20px;
+  }
+
+  .upload-buttons {
+    grid-template-columns: 1fr;
+  }
+
+  .btn-upload-action {
+    padding: 30px 15px;
+  }
+}

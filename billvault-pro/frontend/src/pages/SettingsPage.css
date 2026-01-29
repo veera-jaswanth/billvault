@@ -1,0 +1,62 @@
+.settings-page {
+  min-height: 100vh;
+  background: var(--dark-bg);
+}
+
+.settings-content {
+  max-width: 600px;
+}
+
+.settings-section {
+  background: rgba(22, 33, 62, 0.8);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.settings-section h3 {
+  color: #eaeaea;
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+}
+
+.setting-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.setting-item label {
+  color: #eaeaea;
+  font-weight: 500;
+}
+
+.setting-item input,
+.setting-item select {
+  padding: 0.5rem;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 6px;
+  color: #eaeaea;
+  min-width: 150px;
+}
+
+.btn-danger {
+  background: linear-gradient(135deg, #f83600 0%, #f9d423 100%);
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  margin-top: 1rem;
+  width: 100%;
+}
+
+.btn-danger:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 20px rgba(248, 54, 0, 0.4);
+}

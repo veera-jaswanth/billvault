@@ -1,0 +1,192 @@
+.bill-card {
+  background: white;
+  border-radius: var(--radius);
+  border: 2px solid var(--border);
+  overflow: hidden;
+  transition: all 0.3s;
+  display: flex;
+  flex-direction: column;
+}
+
+.bill-card:hover {
+  box-shadow: var(--shadow-lg);
+  border-color: var(--primary);
+}
+
+.bill-card.expiring {
+  border-color: var(--warning);
+  background-color: #fffbf0;
+}
+
+.bill-card.expired {
+  opacity: 0.7;
+  border-color: var(--danger);
+  background-color: #fef2f2;
+}
+
+.bill-image {
+  width: 100%;
+  height: 200px;
+  background-color: var(--light);
+  overflow: hidden;
+}
+
+.bill-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.bill-placeholder {
+  width: 100%;
+  height: 200px;
+  background: linear-gradient(135deg, #f3f4f6 0%, #e5e7eb 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 48px;
+}
+
+.bill-content {
+  padding: 20px;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.bill-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 15px;
+  gap: 10px;
+}
+
+.merchant-name {
+  margin: 0;
+  color: var(--dark);
+  font-size: 18px;
+  flex-grow: 1;
+  word-break: break-word;
+}
+
+.source-badge {
+  display: inline-block;
+  padding: 4px 10px;
+  color: white;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.bill-details {
+  margin-bottom: 15px;
+  flex-grow: 1;
+}
+
+.bill-date,
+.bill-amount,
+.bill-order-id,
+.bill-location,
+.bill-deadline {
+  margin: 8px 0;
+  font-size: 13px;
+  color: var(--text);
+}
+
+.bill-order-id code {
+  background-color: var(--light);
+  padding: 2px 6px;
+  border-radius: 3px;
+  font-family: 'Courier New', monospace;
+  font-size: 12px;
+}
+
+.deadline-section {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+}
+
+.deadline-status {
+  margin-top: 8px;
+  padding: 8px 10px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.deadline-status.active {
+  background-color: #dcfce7;
+  color: #16a34a;
+}
+
+.deadline-status.expiring {
+  background-color: #fef3c7;
+  color: #92400e;
+}
+
+.deadline-status.passed {
+  background-color: #fee2e2;
+  color: #dc2626;
+}
+
+.btn-delete {
+  width: 100%;
+  padding: 10px 16px;
+  background-color: var(--danger);
+  color: white;
+  border: none;
+  border-radius: var(--radius);
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-delete:hover {
+  background-color: #dc2626;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 480px) {
+  .bill-card {
+    border-radius: var(--radius);
+  }
+
+  .bill-image {
+    height: 150px;
+  }
+
+  .bill-content {
+    padding: 15px;
+  }
+
+  .bill-header {
+    flex-wrap: wrap;
+  }
+
+  .merchant-name {
+    font-size: 16px;
+  }
+
+  .source-badge {
+    font-size: 11px;
+    padding: 3px 8px;
+  }
+
+  .bill-date,
+  .bill-amount,
+  .bill-order-id,
+  .bill-location,
+  .bill-deadline {
+    font-size: 12px;
+  }
+
+  .btn-delete {
+    padding: 8px 12px;
+    font-size: 13px;
+  }
+}

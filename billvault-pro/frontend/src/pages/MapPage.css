@@ -1,0 +1,30 @@
+.map-page {
+  min-height: 100vh;
+  background: var(--dark-bg);
+}
+
+.map-placeholder {
+  background: rgba(22, 33, 62, 0.8);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  padding: 4rem 2rem;
+  text-align: center;
+  margin: 2rem 0;
+}
+
+.map-icon {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+}
+
+.map-placeholder h3 {
+  color: #eaeaea;
+  margin-bottom: 1rem;
+}
+
+.map-placeholder p {
+  color: #a0a0a0;
+  max-width: 400px;
+  margin: 0 auto;
+}
